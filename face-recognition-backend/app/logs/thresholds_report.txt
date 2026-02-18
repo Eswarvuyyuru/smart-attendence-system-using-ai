@@ -1,0 +1,9 @@
+Threshold Evaluation Report
+===========================
+Identities: 4
+Samples: 4
+Recommended distance threshold (EER approx): 0.0000
+Suggested tuning:
+- Conservative (lower FAR): 0.0000
+- Balanced: 0.0000
+- Aggressive (lower FRR): 0.0300
